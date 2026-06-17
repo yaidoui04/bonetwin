@@ -1,0 +1,41 @@
+seed: 0
+out_dir: outputs/_smoke
+
+sensors:
+  merlin_dim: 64
+  ctfm_dim: 32
+  latent_dim: 64
+  volume_size: 16
+  use_ctfm: true
+
+propagation:
+  latent_dim: 64
+  context_dim: 3
+  drift_width: 32
+  drift_depth: 4
+  diffusion_width: 32
+  diffusion_depth: 3
+  decoder_width: 16
+  decoder_depth: 2
+  horizon_years: 5.0
+  dt_years: 0.25
+  n_mc: 8
+  transition_threshold: -2.5
+
+alerts:
+  min_stratum: 8
+
+data:
+  n_train: 32
+  n_calibration: 32
+  n_test: 32
+
+optim:
+  epochs: 1
+  batch_size: 8
+  warmup_epochs: 1
+  precision: fp32
+  max_steps: 2
+
+report:
+  n_bootstrap: 50

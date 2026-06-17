@@ -1,0 +1,11 @@
+data:
+  n_train: 4096
+  n_calibration: 4096
+  n_test: 8026
+  fast_fraction: 0.309
+  slow_mean_delta: -0.26
+  fast_mean_delta: -0.81
+  slow_sd: 0.18
+  fast_sd: 0.14
+  synthetic: true
+  root: data/spine
